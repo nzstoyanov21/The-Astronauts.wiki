@@ -1,7 +1,7 @@
 
 <h2 align="center">Welcome to the The-Astronauts wiki!</h2>
 <p align="center">
-<img src="https://github.com/nzstoyanov21/The-Astronauts/blob/main/docs/assets/logo/logo.jpg"/>
+<img src="https://github.com/nzstoyanov21/The-Astronauts/blob/main/docs/assets/logo/logo.png"/>
 </p>
 <ul>
   <li><a href="https://github.com/nzstoyanov21/The-Astronauts/wiki">Home</a></li>
